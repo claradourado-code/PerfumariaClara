@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja da Clara - Perfumaria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+        .navbar { background-color: #4b0082; }
+        .navbar-brand, .nav-link { color: white !important; }
+        .card-perfume { border-radius: 15px; border: none; transition: 0.3s; }
+        .card-perfume:hover { transform: scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .price { color: #4b0082; font-weight: bold; font-size: 1.2rem; }
+        .login-section { background: white; padding: 20px; border-radius: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .perfume-img { height: 200px; object-fit: cover; border-radius: 10px; }
+        .btn-entrar { background-color: #4b0082; color: white; border-radius: 20px; }
+        .btn-entrar:hover { background-color: #310055; color: white; } 
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg mb-5">
+        <div class="container">
+            <a class="navbar-brand" href="#">🌸 Loja da Clara</a>
+            <div class="ms-auto">
+                <button class="btn btn-outline-light btn-sm">Minha Conta</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row"> 
+    
+            <div class="col-lg-8">
+                <h3 class="mb-4 text-secondary">Nossos Perfumes</h3>
+                <div class="row">
+                    
+                    <div class="col-md-6 mb-4">
+                        <div class="card card-perfume p-3 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1544467316-e97a188d128b?auto=format&fit=crop&w=400&q=80" class="card-img-top perfume-img" alt="Flor de Algodão">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Flor de Algodão</h5>
+                                <p class="text-muted small">Suave e Floral</p>
+                                <p class="price">R$ 155,00</p>
+                                <button class="btn btn-sm btn-outline-dark">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <div class="card card-perfume p-3 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=400&q=80" class="card-img-top perfume-img" alt="Noite Estrelada">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Noite Estrelada</h5>
+                                <p class="text-muted small">Amadeirado Intenso</p>
+                                <p class="price">R$ 210,00</p>
+                                <button class="btn btn-sm btn-outline-dark">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <div class="card card-perfume p-3 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=400&q=80" class="card-img-top perfume-img" alt="Doce Brisa">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Doce Brisa</h5>
+                                <p class="text-muted small">Cítrico Refrescante</p>
+                                <p class="price">R$ 120,00</p>
+                                <button class="btn btn-sm btn-outline-dark">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <div class="card card-perfume p-3 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=400&q=80" class="card-img-top perfume-img" alt="Essência Real">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Essência Real</h5>
+                                <p class="text-muted small">Âmbar e Baunilha</p>
+                                <p class="price">R$ 195,00</p>
+                                <button class="btn btn-sm btn-outline-dark">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="login-section">
+                    <h4 class="text-center mb-4">Área do Cliente</h4>
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label class="form-label small">Nome de Usuário</label>
+                            <input type="text" class="form-control bg-light" value="Clara Adm" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small">E-mail</label>
+                            <input type="email" class="form-control" id="email" value="admin@clara.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small">Senha</label>
+                            <input type="password" class="form-control" id="senha" value="123456">
+                        </div>
+                     <button type="submit" class="btn btn-entrar w-100">Login</button>
+                    </form>
+                    <hr>
+                    <p class="text-center small text-muted">Esqueci Minha Senha</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="text-center py-4 mt-5 text-muted">
+        <p>© 2026 Loja da Clara - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
